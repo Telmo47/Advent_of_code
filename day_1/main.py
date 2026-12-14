@@ -1,7 +1,11 @@
+#part 1
+
 a = []
 hashmap = {}
 j = 0
+h = 0
 mul = 1
+mul2 = 1
 
 with open('input.txt', 'r') as file:
     # Read and append each line to the list
@@ -29,4 +33,18 @@ while j < 3:
     del hashmap[chave]
     j += 1
 
-print (mul)
+# print (mul)
+
+
+# part 2
+
+while h < 3:
+    chave = min(hashmap, key=hashmap.get)
+    print(chave)         
+    print(hashmap[chave])
+    mul2 *= int(chave)
+    del hashmap[chave]
+    h += 1
+
+print (mul2)
+    
